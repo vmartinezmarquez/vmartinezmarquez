@@ -1,16 +1,77 @@
-## Hi there 👋
+# Víctor Martínez
 
-<!--
-**vmartinezmarquez/vmartinezmarquez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | SQL · Python · Power BI · Excel
 
-Here are some ideas to get you started:
+Soy Ingeniero Mecánico y Data Analyst, con más de 10 años de experiencia profesional en áreas comerciales, ingeniería y operaciones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente estoy enfocado en transformar datos en información útil para entender problemas de negocio, identificar oportunidades y apoyar la toma de decisiones.
+
+Mi experiencia profesional me permite abordar el análisis de datos no solo desde la parte técnica, sino también desde el contexto del negocio, los procesos y las necesidades reales de las organizaciones.
+
+## 🛠️ Stack técnico
+
+**Lenguajes y análisis**
+- SQL
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+
+**Business Intelligence y visualización**
+- Power BI
+- DAX
+- Excel
+
+**Análisis de datos**
+- Limpieza y preparación de datos
+- Análisis exploratorio de datos (EDA)
+- KPIs y métricas de negocio
+- Análisis de cohortes y funnels
+- Pruebas A/B y análisis estadístico
+- Visualización y comunicación de hallazgos
+
+- ## 📊 Proyectos destacados
+
+### 🚀 RappiPlus — Análisis integral de negocio
+
+Proyecto de análisis end-to-end orientado a evaluar el desempeño de un negocio digital y convertir los datos en recomendaciones para la toma de decisiones.
+
+**Qué analicé:**
+- Rentabilidad del negocio y principales KPIs.
+- Funnel de conversión desde la visita hasta la compra.
+- Retención de usuarios mediante análisis de cohortes.
+- Impacto de un experimento A/B sobre la conversión.
+
+**Herramientas:** Python · SQL · Power BI · Estadística
+
+**Resultados destacados:**
+- Ingresos analizados: **$9.64M**
+- Margen estimado: **30.5%**
+- Conversión final del funnel: **3.31%**
+- El experimento A/B aumentó la conversión en **0.60 puntos porcentuales**, pero la diferencia no fue estadísticamente significativa.
+
+🔗 [Ver proyecto completo](https://github.com/vmartinezmarquez/rappiplus-business-analysis)
+
+### 📡 ConnectaTel — Análisis de clientes y comportamiento de uso
+
+Análisis exploratorio de clientes de una empresa de telecomunicaciones en México y Colombia, enfocado en identificar patrones de comportamiento y segmentos relevantes para el negocio.
+
+**Qué trabajé:**
+- Limpieza y validación de calidad de datos.
+- Análisis exploratorio y tratamiento de valores atípicos.
+- Segmentación de clientes por edad y nivel de uso.
+- Identificación de patrones y elaboración de recomendaciones de negocio.
+
+**Herramientas:** Python · Pandas · NumPy · Matplotlib · Seaborn
+
+**Hallazgo destacado:**  
+La mayor parte de los clientes se concentra en niveles de **uso medio**, mientras que la segmentación permitió identificar grupos de bajo y alto uso con comportamientos diferenciados.
+
+🔗 [Ver proyecto completo](https://github.com/vmartinezmarquez/connectatel-customer-analysis)
+
+---
+
+## 📫 Contacto
+
+Actualmente estoy enfocado en oportunidades como **Data Analyst, Business Intelligence Analyst y Business Analyst**, donde pueda combinar análisis de datos, conocimiento de negocio y experiencia en operaciones.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/victormartinezm31/)
+- 📧 victormartinezmarquez@hotmail.com
+- 📍 Cartagena de Indias, Colombia
