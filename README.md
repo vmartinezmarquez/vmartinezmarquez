@@ -27,7 +27,31 @@ Mi experiencia profesional me permite abordar el análisis de datos no solo desd
 - Pruebas A/B y análisis estadístico
 - Visualización y comunicación de hallazgos
 
-- ## 📊 Proyectos destacados
+## 📊 Proyectos destacados
+
+  ### 🚆 MetroPT – Predictive Maintenance Analytics
+
+**Proyecto independiente de análisis de datos aplicado al mantenimiento industrial.**
+
+Análisis exploratorio de más de 10,7 millones de registros de sensores de una unidad de producción de aire comprimido de un tren del Metro de Porto, Portugal.
+
+**Herramientas:** Python, Pandas, NumPy, Matplotlib y SciPy.
+
+**Competencias aplicadas:**
+- Procesamiento de grandes volúmenes de datos.
+- Análisis de series temporales.
+- Caracterización de estados operativos.
+- Detección estadística de anomalías.
+- Análisis de correlaciones.
+- Recomendaciones de mantenimiento.
+
+**Hallazgo destacado:**
+
+Se identificaron 2.553 períodos operativos con desviaciones estadísticas de duración o presión, equivalentes al 11,26 % de los períodos completos analizados, permitiendo priorizar eventos para investigaciones de mantenimiento.
+
+🔗 [Ver proyecto completo](https://github.com/vmartinezmarquez/MetroPT-Predictive-Maintenance)
+
+---
 
 ### 🚀 RappiPlus — Análisis integral de negocio
 
